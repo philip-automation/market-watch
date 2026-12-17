@@ -3235,5 +3235,70 @@
   "desc": "I need an existing multi-page PDF form rebuilt in LiveCycle Designer as a large-print, fillable, accessible dynamic XFA form. The form must use 18 to 22 pt text and be suitable for users who rely on screen readers and keyboard navigation.\nI have the original PDF, but I need help defining the field rules and form behavior. The rebuilt form should support dependent fields, automatically fill in values or choices where appropriate, and include repeatable table rows that users can add or remove.\nAccessibility is essential. I need proper screen reader text, logical tab order, and a final form designed for PDF/UA and WCAG compliance. AcroForms or Acrobat-only solutions will not meet the requirement.\nPlease share relevant examples of dynamic XFA or accessible PDF forms you have completed. We will begin with a paid test page, with additional forms to follow after successful completion.",
   "query": "pdf extraction",
   "found_at": "2026-12-17 16:07"
+ },
+ {
+  "id": 40872215,
+  "title": "Legal Expert - Derivatives ($80 - $180/hr)",
+  "budget_min": 80.0,
+  "budget_max": 180.0,
+  "currency": "USD",
+  "usd_rate": 1.0,
+  "bids": 2,
+  "url": "https://www.freelancer.com/projects/legal-research/Legal-Expert-Derivatives",
+  "desc": "Location: Remote (USA & Canada Only)\n\nLegal Expert (Derivatives)s to contribute to a customer's project focused on the analysis and annotation of complex legal data in the derivative products sphere. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters. This opportunity is ideal for skilled US and Canada based derivatives lawyers passionate about the intersection of law, finance, and advanced technology.\n\nScope of Work\nAnalyze and annotate legal documents related to swaps, options, futures, and other derivatives products.\nReview and provide expert commentary on ISDA agreements and related collateral arrangements.\nDevelop, refine, and validate complex annotation guidelines for use in data-driven AI applications.\nConduct regulatory analysis concerning US and Canadian derivatives regulations, ensuring comprehensive coverage and accuracy.\nDraft detailed explanations of legal concepts and issues relevant to derivatives contracts and regulatory compliance.\nCollaborate with project managers and other legal experts to clarify requirements and enhance annotation quality.\nContribute feedback to continually improve project processes and data quality standards.\n\nPreferred Qualifications\nLicensed legal professional in the United States or Canada with a strong background in derivatives",
+  "query": "data extraction",
+  "found_at": "2026-12-17 20:38"
+ },
+ {
+  "id": 40871964,
+  "title": "Desktop Thermometer App Field Trial(only from Uk) -- 3",
+  "budget_min": 30.0,
+  "budget_max": 250.0,
+  "currency": "USD",
+  "usd_rate": 1.0,
+  "bids": 7,
+  "url": "https://www.freelancer.com/projects/report-writing/Desktop-Thermometer-App-Field-Trial-40871964",
+  "desc": "Join CoolRater’s winter 2026–27 field trial of a Windows app that measures the Heat-Transfer Coefficient of your home, a statistic used to support heat-pump sizing. Participants will install the app, connect an Octopus Energy account, provide half-hourly smart-meter data, and collect overnight temperatures using four Elitech RC-5+ loggers, which will be provided. Applicants must heat their home with a gas boiler and avoid using energy outside the home during trial sessions. Basic computer skills are sufficient; CSV editing and installing unsigned trial software are required. Five participants are sought each month from November 2026 to February 2027.\r\n\r\nCoolRater is a desktop app which will measure the heat transfer coefficient HTC for a building, a function that has become increasingly important in recent years for use in sizing heat pumps. A field trial is being run this winter with these objectives:\r\n\r\n1. To obtain temperature and energy data for a range of properties. Currently CoolRater has only been used for the author’s own property.\r\n\r\n2. to obtain data from properties where the temperature varies between locations due to variations in insulation or heat distribution. For example close to a solid floor with no insulation, or in rooms which do not have double glazing.\r\n\r\n3. To find out if users have any problems in using the app, or have any dislikes or need for additional features or improvements.\r\n\r\nThere are some specific requirements for participants:\r\n\r\n1. The app",
+  "query": "data extraction",
+  "found_at": "2026-12-17 20:38"
+ },
+ {
+  "id": 40872065,
+  "title": "Build and Launch a US Business",
+  "budget_min": 12500.0,
+  "budget_max": 37500.0,
+  "currency": "INR",
+  "usd_rate": 0.010834,
+  "bids": 5,
+  "url": "https://www.freelancer.com/projects/business-development/Build-Launch-Business",
+  "desc": "# PROJECT: HELP US BUILD AND GROW A BUSINESS IN THE UNITED STATES\n\nWe are looking for an experienced startup operator, business builder or venture-building consultant who can help us identify, establish, launch and grow a business targeting the US market.\n\nThis is not a conventional market research assignment.\n\nWe want someone who understands the US business ecosystem and has practical experience taking business ideas from discovery to paying customers.\n\n## 1. Our objective\n\nEstablish a commercially viable business targeting customers in the United States.\n\nWe are open to:\n- AI-powered businesses.\n- B2B SaaS products.\n- AI automation and agent-based solutions.\n- Industry-specific software.\n- Technology-enabled services.\n- Recurring-revenue business models.\n- Other opportunities with strong commercial potential.\n\nWe have not finalised the business idea. We expect you to help us identify what we should sell.\n\nDo not assume that we have already selected an industry or product.\n\n## 2. What we expect you to do\n\nWe want someone who can help us with the complete business-building journey.\n\n**A. Business ideation and opportunity discovery**\n- Research the US market.\n- Identify expensive, recurring business problems.\n- Discover underserved customer segments.\n- Identify opportunities where customers are willing to pay.\n- Evaluate AI and technology opportunities.\n- Recommend the strongest business opportunities.\n\n**B. Market and competitor research**\n- Study the US competitive landscape",
+  "query": "ai chatbot",
+  "found_at": "2026-12-17 20:38"
+ },
+ {
+  "id": 40871882,
+  "title": "Feature Film Sound Design",
+  "budget_min": 1500.0,
+  "budget_max": 3000.0,
+  "currency": "GBP",
+  "usd_rate": 1.279597,
+  "bids": 17,
+  "url": "https://www.freelancer.com/projects/audio-editing/Feature-Film-Sound-Design",
+  "desc": "I'm looking for a comprehensive sound designer for a full feature film project. \n\nThe work includes:\n- Cleaning up and improving recorded audio\n- Dialogue editing and noise removal\n- Adding sound effects and ambient background sounds\n- Music placement and final audio mix\n\nIdeal skills and experience:\n- Proven experience in sound design for feature films\n- Proficiency in audio editing software\n- Strong understanding of dialogue, sound effects, and music integration\n- Attention to detail and ability to meet deadlines",
+  "query": "gpt integration",
+  "found_at": "2026-12-17 20:38"
+ },
+ {
+  "id": 40872092,
+  "title": "Launch US Dropshipping Brand Marketing",
+  "budget_min": 1500.0,
+  "budget_max": 12500.0,
+  "currency": "INR",
+  "usd_rate": 0.010834,
+  "bids": 11,
+  "url": "https://www.freelancer.com/projects/dropshipping/Launch-Dropshipping-Brand-Marketing",
+  "desc": "I am launching an international dropshipping business from India, primarily targeting the US market, with the goal of reaching 5–10 lakhs in revenue from January 2027.\n\nI need hands-on support with marketing and acquiring US customers first. I want to work with someone who has successfully launched and scaled dropshipping businesses for the US market and understands how to build a sustainable brand rather than relying only on short-term sales.\n\nThe marketing approach should use whatever channels are most applicable, including Facebook and Instagram ads, TikTok ads and influencer videos, and Google ads and search traffic. The focus is on creating a brand that generates repeat customers, with a practical strategy for product positioning, customer acquisition, ad testing, conversion growth, and retention.",
+  "query": "google sheets automation",
+  "found_at": "2026-12-17 20:38"
  }
 ]
