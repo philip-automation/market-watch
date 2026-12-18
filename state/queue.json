@@ -3339,5 +3339,57 @@
   "desc": "Je souhaite faire transcrire des documents PDF ou numérisés rédigés en anglais, français et japonais.\n\nLe livrable attendu est un texte fidèle au contenu original, sans conserver de mise en page particulière. La transcription devra être claire, complète et soigneusement relue afin d’éviter les erreurs de saisie, y compris pour les caractères japonais.",
   "query": "pdf extraction",
   "found_at": "2026-12-17 23:56"
+ },
+ {
+  "id": 40872846,
+  "title": "Enter 200 Contacts Into Excel",
+  "budget_min": 250.0,
+  "budget_max": 750.0,
+  "currency": "USD",
+  "usd_rate": 1.0,
+  "bids": 12,
+  "url": "https://www.freelancer.com/projects/data-analysis/Enter-Contacts-Into-Excel",
+  "desc": "I need 200 contacts entered accurately into an Excel spreadsheet from a Word document or text file that I will provide. Each record should include the person’s name, phone number, and email address.\n\nPlease organize the data into clear, consistent columns and check for typing errors, missing fields, and duplicate entries before delivery. The final deliverable should be a clean, editable Excel file containing all 200 contacts.",
+  "query": "data extraction",
+  "found_at": "2026-12-18 05:05"
+ },
+ {
+  "id": 40872858,
+  "title": "Remote Image Editing QA Specialist",
+  "budget_min": 12500.0,
+  "budget_max": 37500.0,
+  "currency": "INR",
+  "usd_rate": 0.010836,
+  "bids": 3,
+  "url": "https://www.freelancer.com/projects/adobe-photoshop/Remote-Image-Editing-Specialist",
+  "desc": "Hi,\n\nHope you are doing well!\n\nPosition: Image Edit QA Specialist\nYOE: 1+ Years\nEmployment Type: Contract (12 Weeks)\nLocation: Remote\nAvailability: 8 hours per day (4 hrs PST Overlap)\n\nBefore proceeding with the next steps, kindly confirm the following:\n\n\n\nPlease share your updated resume with your LinkedIn ID.\n\n\n\nAre you available to join a 12-week contract?\t\nYears of Experience?\t\nWhat will be your Notice Period?\t\nWhat is your current CTC/salary?\t\nWhat is your expected CTC/salary?\t\nPlease share your LinkedIn ID for submission\t\n\nRole Overview \nWe are seeking detail-oriented QA Reviewers to check and approve image edits used to train next-generation AI image\nediting models. Each task contains an original image, a written editing instruction (prompt), an edit category (L2) and the\nedited image produced by an annotator. You verify that the edit follows the instructions exactly, looks photorealistic and\nleaves everything else untouched, then approves it, fix it or send it back with clear feedback. This role suits senior photo\nretouchers, art directors, creative leads and image QA specialists who combine a sharp eye for visual defects with strong\nwritten English. It is a remote, project-based role, with training and guidelines provided.\n\nWhat does day-to-day look like:\n• Review edited images against the original image, the prompt and its L2 category, and confirm the edit does exactly what\nwas asked, nothing more and nothing less\n• Check realism and technical quality: lighting, sha",
+  "query": "data extraction",
+  "found_at": "2026-12-18 05:05"
+ },
+ {
+  "id": 40872823,
+  "title": "Polish Chinese Crossword Clues",
+  "budget_min": 30.0,
+  "budget_max": 250.0,
+  "currency": "USD",
+  "usd_rate": 1.0,
+  "bids": 16,
+  "url": "https://www.freelancer.com/projects/editing/Polish-Chinese-Crossword-Clues",
+  "desc": "I need AI-translated English crossword clues polished into natural, puzzle-friendly Simplified Chinese for Mainland China.\n\nThe clues include a mix of straight definitions and wordplay or pun clues. Please improve wording, clarity, and idiomatic flow while preserving the intended meaning and crossword-solving experience. The final Chinese clues should read naturally to native speakers and be suitable for publication in a crossword puzzle.\n\nThe attached file contains 60 rows of English clues marked by three colors representing the Basic, Intermediary and Advanced levels. The three columns headed “SAMPLE SENTENCES” are not to be translated but to give you some context for a better understanding of how some English clues should be interpreted.  All three-colored columns of the clues have been AI translated into simplified Chinese, and your job is to correct or modify the translations faithfully to the underlying meaning of each clue. \n\nYour performance will be evaluated based on the following specifics:\n\nAccuracy of corrections or modifications;\nAppropriateness of corrections or modifications for the target groups of  puzzle users;\nSuccinctness (or brevity) of corrections or modifications: the shorter the better;\nDiversity of corrections or modifications when it comes to identically-worded English clues (repetition should be avoided whenever possible); and\nUtility of corrections or modifications (the more colloquial the better).\n\nAll corrected or modified versions should be ente",
+  "query": "ai chatbot",
+  "found_at": "2026-12-18 05:05"
+ },
+ {
+  "id": 40872612,
+  "title": "RN Review for NCLEX Prep Content",
+  "budget_min": 250.0,
+  "budget_max": 750.0,
+  "currency": "AUD",
+  "usd_rate": 0.646461,
+  "bids": 3,
+  "url": "https://www.freelancer.com/projects/medical-writing/Review-for-NCLEX-Prep-Content",
+  "desc": "IMPORTANT: THIS PROJECT IS ONLY FOR REGISTERED NURSES WITH A CURRENT, ACTIVE LICENCE. Bids without licence details will not be considered.\n\nABOUT THE PROJECT\nWe run an Australian online NCLEX-RN exam-prep platform for internationally qualified nurses sitting the NCLEX-RN as part of the Ahpra / NMBA registration pathway. The question bank and study content were drafted with AI assistance and must be checked by a qualified Registered Nurse before students use it. We are looking for one or more RNs to review the content for clinical accuracy.\n\nWHO CAN APPLY\n- You must hold current, active registration as a Registered Nurse. Australian RNs: we will check your registration on the Ahpra public register before awarding. Other countries: we will check the official register (for US nurses, Nursys).\n- Strongly preferred: an Ahpra-registered RN with hands-on Australian clinical experience (medical-surgical, critical care, emergency, maternity, paediatrics or mental health).\n- A big plus: you passed the NCLEX-RN yourself, or you have taught or tutored NCLEX-RN preparation, or written NCLEX-style questions, including Next Generation NCLEX (NGN) item types.\n- You understand both the US-based NCLEX-RN standard and Australian practice, because many items include an \"Australian practice\" note.\n- Excellent written English and attention to detail.\n\nWHAT YOU WILL REVIEW (about 12,000 items in total)\n- About 3,900 standalone practice questions: multiple choice, select all that apply, matrix, high",
+  "query": "ai chatbot",
+  "found_at": "2026-12-18 05:05"
  }
 ]
