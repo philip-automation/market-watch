@@ -4184,5 +4184,18 @@
   "desc": "Vettora Talent finds and screens candidates for recruiting agencies, white label. Seif K., who runs Vettora, has delivered this service to about 20 agencies as a freelancer.\n\nWe need a few sales reps to reach recruiting and staffing agency owners in the US, UK, Canada, Europe and Australia and send interested agencies to our brief form. We handle the sale, invoicing and delivery.\n\nPay is commission only. No hourly rate, no base, no pay for leads or calls. When a new agency pays and the payment clears, we pay you through Freelancer.com on the 5th of the next month: $75 to $135 per new agency depending on your monthly volume and whether the lead was yours, a $150 bonus at 10 deals in a month, and 10% of repeat orders for 6 months (15% from the agency's 3rd order). A $199 starter order pays $40 at first.\n\nYou get a script, the offers, a sample shortlist, a lead sheet and a referral code. 30-day trial. The budget shown is the commission for one closed deal, paid only after the agency pays.\n\nIn your bid, tell us who you have sold to before and write the first message you'd send an agency owner.",
   "query": "python script",
   "found_at": "2026-12-19 19:44"
+ },
+ {
+  "id": 40875398,
+  "title": "Sogdo Academy – Global Freelance Sales & Business Development Partners (20% Commission)",
+  "budget_min": 12500.0,
+  "budget_max": 37500.0,
+  "currency": "INR",
+  "usd_rate": 0.010833,
+  "bids": 3,
+  "url": "https://www.freelancer.com/projects/sales/Sogdo-Academy-Global-Freelance-Sales",
+  "desc": "# Company: Sogdo Academy (by Sogdo)\n**Payment Model: Commission-Based (20%) | Global Opportunity**\n\n## Project Description\n\nSogdo Academy is looking for motivated Sales Representatives, Business Development Managers, Freelance Business Partners and Lead Generation Specialists to help expand our education and professional training ecosystem globally.\n\nSogdo Academy offers industry-oriented courses, technology training, professional development programs, internships, workshops and career-focused learning opportunities.\n\nWe are looking for independent partners who can connect students, working professionals, businesses, colleges and organizations with our educational programs.\n\n## What We Offer\n\n- Software Development and Full-Stack Training\n- AI, Machine Learning and Generative AI Programs\n- Java, Python, React and Backend Development\n- Cloud Computing, DevOps and System Design\n- Data Structures and Software Engineering Programs\n- Internship and Career Development Programs\n- Corporate Training and Customized Learning\n- Technical Workshops and Professional Upskilling\n- Global Learning and Education Opportunities\n\n## Responsibilities\n\n- Identify potential students, professionals and business customers.\n- Promote Sogdo Academy programs globally.\n- Generate qualified leads and inquiries.\n- Connect with colleges, universities, companies and training organizations.\n- Explain courses, programs and learning opportunities.\n- Follow up with interested candidates.\n- Help convert inquiries",
+  "query": "data extraction",
+  "found_at": "2026-12-19 22:35"
  }
 ]
