@@ -4197,5 +4197,18 @@
   "desc": "# Company: Sogdo Academy (by Sogdo)\n**Payment Model: Commission-Based (20%) | Global Opportunity**\n\n## Project Description\n\nSogdo Academy is looking for motivated Sales Representatives, Business Development Managers, Freelance Business Partners and Lead Generation Specialists to help expand our education and professional training ecosystem globally.\n\nSogdo Academy offers industry-oriented courses, technology training, professional development programs, internships, workshops and career-focused learning opportunities.\n\nWe are looking for independent partners who can connect students, working professionals, businesses, colleges and organizations with our educational programs.\n\n## What We Offer\n\n- Software Development and Full-Stack Training\n- AI, Machine Learning and Generative AI Programs\n- Java, Python, React and Backend Development\n- Cloud Computing, DevOps and System Design\n- Data Structures and Software Engineering Programs\n- Internship and Career Development Programs\n- Corporate Training and Customized Learning\n- Technical Workshops and Professional Upskilling\n- Global Learning and Education Opportunities\n\n## Responsibilities\n\n- Identify potential students, professionals and business customers.\n- Promote Sogdo Academy programs globally.\n- Generate qualified leads and inquiries.\n- Connect with colleges, universities, companies and training organizations.\n- Explain courses, programs and learning opportunities.\n- Follow up with interested candidates.\n- Help convert inquiries",
   "query": "data extraction",
   "found_at": "2026-12-19 22:35"
+ },
+ {
+  "id": 40875534,
+  "title": "Pharma Enterprise Sales Partnerships Lead",
+  "budget_min": 1500.0,
+  "budget_max": 3000.0,
+  "currency": "USD",
+  "usd_rate": 1.0,
+  "bids": 1,
+  "url": "https://www.freelancer.com/projects/sales/Pharma-Enterprise-Sales-Partnerships",
+  "desc": "# Job Description: Enterprise Sales & Partnerships Lead (Pharma and PSP)\n\n**Company:** PACE Align (mypacehub.com), a Saudi-founded treatment continuity intelligence platform for specialty injectable therapies[1]\n**Type:** Remote, part-time, project-based or fractional. Open to independent contractors worldwide, with overlap with Saudi/GCC business hours.\n**Reports to:** Founder / CEO\n\n## About PACE Align\n\nPACE Align is a programme-intelligence layer that sits above patient support programmes (PSPs) for biologics and long-term specialty injectables. It connects enrolment, treatment-rhythm signals, persistence risk, PSP interventions and verified outcomes. The PSP keeps running the programme, and PACE makes risk, action and performance independently visible to pharma. It works alongside existing PSP operations through FHIR/EHR interoperability, PSP/CRM interfaces, APIs and CSV pathways, and it can also be white-labelled for partners.[1]\n\n## The Role\n\nYou will open and close enterprise accounts with pharma companies and PSP operators, and build partnerships with them. Your first priority is customer challenge discovery. You will find out where each prospect's programme loses visibility, accountability or continuity. Then you will turn that into a scoped pilot and a contract.\n\n## Responsibilities\n\n- Build a target list of pharma affiliates in Saudi Arabia and the GCC, covering Patient Access/PAM, Patient Support BU, Brand/Performance, and Medical Affairs. Add PSP vendors and oper",
+  "query": "data extraction",
+  "found_at": "2026-12-20 01:28"
  }
 ]
