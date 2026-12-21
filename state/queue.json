@@ -4587,5 +4587,44 @@
   "desc": "Saya membutuhkan penerjemahan artikel sekitar 1.000 kata dari Bahasa Indonesia ke Bahasa Inggris. Topiknya adalah tips jualan online untuk pemula.\n\nSaya akan menyediakan file Word berbahasa Indonesia, dan hasil akhirnya harus berupa file Word berbahasa Inggris yang natural, rapi, serta mudah dibaca. Artikel ditujukan untuk pemula yang ingin mulai jualan online, dengan gaya bahasa santai dan mudah dipahami.\n\nMohon pertahankan semua nama platform dan istilah lokal dalam Bahasa Indonesia. Terjemahan tidak boleh dilakukan secara mentah menggunakan Google Translate; mohon lakukan pengecekan dan penyuntingan manual agar maknanya akurat serta mengalir alami.\n\nDeadline pengerjaan adalah 2 hari setelah project dimulai. Jika hasilnya memuaskan, saya berencana melanjutkan kerja sama untuk artikel berikutnya.",
   "query": "google sheets automation",
   "found_at": "2026-12-20 21:28"
+ },
+ {
+  "id": 40876884,
+  "title": "UK solicitor (SRA regulated): fixed-fee review of terms, privacy notice and DPIA for a record-keeping web app",
+  "budget_min": 20.0,
+  "budget_max": 250.0,
+  "currency": "GBP",
+  "usd_rate": 1.278443,
+  "bids": 7,
+  "url": "https://www.freelancer.com/projects/legal/solicitor-SRA-regulated-fixed-fee",
+  "desc": "I'm a UK founder launching a web product called Left in Charge. It keeps one private file for each person whose money someone looks after, such as an attorney or deputy recording money in and out, receipts and decisions. If the person dies, the same file becomes an estate file for the executor. Launch is in England and Wales. Private beta opens on 2 April 2027.\n\nThe product never holds or moves money, never gives legal, tax or financial advice, and never completes or submits official forms. Bank feeds are read-only through an FCA-authorised provider.\n\nI need a solicitor to review a set of drafts that were written with AI tools and have not been reviewed by anyone. I'm looking for written comments and changes, and a short answer to each of 14 specific questions.\n\nWhat you would review (about 85 pages in total)\n\nTerms of service, including the subscription section\nSubscription purchase-flow wording (key-information panel, reminders, cooling-off, cancellation)\nPrivacy notice\nData protection impact assessment\nData minimisation rules\nProcedure for requests from the person, regulators, courts, the Office of the Public Guardian and executors\nRetention schedule\n\nThe 14 questions cover\n\nWhere preparing probate papers for a fee becomes a reserved legal activity under the Legal Services Act 2007, and whether the planned estate features stay on the right side of it\nController or processor status, the special category condition for health information that a file implies, whether an approp",
+  "query": "web scraping",
+  "found_at": "2026-12-21 00:39"
+ },
+ {
+  "id": 40876845,
+  "title": "Picture Ai Make up Maybelline",
+  "budget_min": 5000.0,
+  "budget_max": 10000.0,
+  "currency": "USD",
+  "usd_rate": 1.0,
+  "bids": 13,
+  "url": "https://www.freelancer.com/projects/ai-art-creation/Picture-Make-Maybelline",
+  "desc": "Saya membuat gambar yang berbasis ai tentang make up Maybelline \nUntuk membantu keluarga saya yang sedang kesulitan ekonomi",
+  "query": "ai chatbot",
+  "found_at": "2026-12-21 00:39"
+ },
+ {
+  "id": 40876872,
+  "title": "B2B Lead Generation Campaign",
+  "budget_min": 250.0,
+  "budget_max": 750.0,
+  "currency": "USD",
+  "usd_rate": 1.0,
+  "bids": 20,
+  "url": "https://www.freelancer.com/projects/b2b-marketing/Lead-Generation-Campaign-40876872",
+  "desc": "I need a digital marketing strategy and campaign focused on generating more leads or sales from business owners and company decision-makers.\n\nThe work should cover social media ads, Google search ads, email marketing, and LinkedIn outreach or advertising. I want a coordinated approach that targets the right B2B audience, drives qualified prospects to take action, and supports measurable lead generation.\n\nPlease outline the recommended campaign strategy, targeting, ad and email messaging, conversion approach, and performance tracking. The final deliverable should include a clear execution plan for each channel and recommendations for optimising results over time.\n\nThe final deliverable should also include the finished ad creatives and email copy, written out in full. The campaign is planned to launch on January 11.\n\nWe are a YouTube MCN company, and our focus is getting content creators or aggregation companies onboard our network.",
+  "query": "google sheets automation",
+  "found_at": "2026-12-21 00:39"
  }
 ]
