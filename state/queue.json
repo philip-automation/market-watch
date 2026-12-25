@@ -6251,5 +6251,31 @@
   "desc": "I need a 7-minute crime documentary sample edit based on a script or story outline that I will provide. The sample should follow a dark and suspenseful style with dramatic music, creating a compelling true-crime atmosphere.\n\nPlease turn the provided story into a polished documentary-style video with strong pacing, appropriate visuals, sound design, and engaging storytelling. This sample is unpaid and will be used to assess editing quality and creative fit for future work.",
   "query": "python script",
   "found_at": "2026-12-24 21:57"
+ },
+ {
+  "id": 40882623,
+  "title": "Organize Financial Records",
+  "budget_min": 30.0,
+  "budget_max": 250.0,
+  "currency": "USD",
+  "usd_rate": 1.0,
+  "bids": 14,
+  "url": "https://www.freelancer.com/projects/administrative-support/Organize-Financial-Records",
+  "desc": "I need admin support focused on data entry and document organization. The work involves organizing receipts, invoices, and financial records, with a key task of matching receipts and invoices to the relevant payments.\n\nPlease keep records accurate, clearly organized, and easy to review. The final files should be structured logically so I can quickly track supporting documents against payment activity.",
+  "query": "data extraction",
+  "found_at": "2026-12-25 02:26"
+ },
+ {
+  "id": 40882621,
+  "title": "Sales CRM App Development",
+  "budget_min": 1500.0,
+  "budget_max": 12500.0,
+  "currency": "INR",
+  "usd_rate": 0.010768,
+  "bids": 20,
+  "url": "https://www.freelancer.com/projects/user-interface-ia/Sales-CRM-App-Development",
+  "desc": "I need a mobile app with a CRM designed to manage sales leads and customers. The system will mainly be used by business owners and managers, so it should provide a clear, practical way to view customer information, track leads, and manage sales activity.\n\nThe app and CRM should have an intuitive interface and reliable data handling across the required user workflows. Please include your recommended technology stack, development approach, and any relevant examples of similar CRM or business management apps you have built.",
+  "query": "data extraction",
+  "found_at": "2026-12-25 02:26"
  }
 ]
