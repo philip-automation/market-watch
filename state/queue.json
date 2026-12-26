@@ -7122,5 +7122,44 @@
   "desc": "I need an accurate AutoCAD road layout drawing to support a renovation or extension project. The drawing should be clear, professionally presented, and suitable for use during the design and planning process.\n\nPlease provide the final editable AutoCAD file along with a PDF version of the completed layout.",
   "query": "pdf extraction",
   "found_at": "2026-12-26 19:28"
+ },
+ {
+  "id": 40884806,
+  "title": "Write a Clinical Peptides Book",
+  "budget_min": 750.0,
+  "budget_max": 1500.0,
+  "currency": "USD",
+  "usd_rate": 1.0,
+  "bids": 6,
+  "url": "https://www.freelancer.com/projects/research/Write-Clinical-Peptides-Book",
+  "desc": "I'm looking for a skilled writer and physician that wants to collaborate on a project to create a comprehensive book on peptides, targeting medical and science professionals. The book should focus on clinical uses and current research, covering all areas including:\n\n- Cancer, diabetes, and metabolic health\n- Skin health, aging, and wound healing\n- Hormones, brain health, and immune conditions\n\nThe ideal candidate should be a physician and have:\n\n- Strong background in medical or scientific writing\n- some knowledge of peptides and their applications\n- Research skills to compile current studies and clinical data\n- Ability to write clearly and professionally for a specialized audience\n\nExperience in publishing scientific literature is a plus.\nI have actually compiled all the preliminary information necessary to write this book but would like it to be a collaboration with a physician. I am a doctor of clinical nutrition and believe the collaboration would work well.",
+  "query": "data extraction",
+  "found_at": "2026-12-26 22:58"
+ },
+ {
+  "id": 40884721,
+  "title": "Male Native Greek Voice Recording Contributors",
+  "budget_min": 30.0,
+  "budget_max": 250.0,
+  "currency": "USD",
+  "usd_rate": 1.0,
+  "bids": 3,
+  "url": "https://www.freelancer.com/projects/voice-acting/Male-Native-Greek-Voice-Recording",
+  "desc": "Job Title: Freelance Male Native Greek Voice Contributor (Remote, Project-Based)\n\nWorkplace Type: Remote\n\nJob Type: Contract / Temporary\n\nJob Description:\n\nCx Vocal Bridge LLC is recruiting Male native Greek speakers for a short-term, remote Greek Read Speech Data Collection project. You will record up to 1,000 standard Modern Greek sentences from your mobile phone in a quiet indoor environment.\n\nCompensation:\n\n$60 USD per completed and approved recording set (base rate)\n+$10 USD early-bird bonus if submitted and approved before the deadline (up to $70 USD total)\nPayment is per approved set (each participant may record one set only).\n\nWhat You Need:\n\nNative Modern Greek speaker (standard Greek, no strong dialects; slight accents acceptable)\nAge 18–60 (adults only)\nClear articulation and natural reading voice (no hoarseness, stuttering, or lisping)\nA mainstream Android or iOS smartphone with sufficient free storage\nAccess to a quiet indoor room with minimal echo/reverberation",
+  "query": "data extraction",
+  "found_at": "2026-12-26 22:58"
+ },
+ {
+  "id": 40884732,
+  "title": "Diseño de sistema de bloqueo mecánico para portón corredizo de doble hoja pesado",
+  "budget_min": 30.0,
+  "budget_max": 250.0,
+  "currency": "USD",
+  "usd_rate": 1.0,
+  "bids": 14,
+  "url": "https://www.freelancer.com/projects/mechanical-design/Dise-sistema-bloqueo-mec-nico",
+  "desc": "Descripción del proyecto:\nSe busca un profesional para diseñar un sistema de bloqueo mecánico para un portón corredizo de doble hoja de madera, de considerable peso.\nEl objetivo es crear un mecanismo que bloquee e inmovilice ambas hojas de manera efectiva, impidiendo su apertura forzada desde el exterior. La solución debe ser sencilla, robusta, confiable y adaptada a un portón pesado.\n\nCriterios de diseño (no negociables):\n•\t100% mecánico: no se aceptan soluciones electrónicas, eléctricas, motorizadas ni con microcontroladores.\n•\tSolución a medida y creativa: no se aceptan propuestas basadas en productos comerciales estándar (cerraduras de catálogo, candados, etc.).\n\nEntregables obligatorios (paquete completo de diseño):\n1.\tModelo 3D técnico del mecanismo: vistas explotadas, cortes y detalles de cada pieza, con materiales y dimensiones. No se acepta una sola vista: deben incluirse las suficientes para entender el funcionamiento completo.\n2.\tAnimación o secuencia de funcionamiento (valorada): video corto o GIF mostrando el ciclo de bloqueo/desbloqueo.\n3.\tPlanos de taller 2D: fabricación de cada pieza con cotas, tolerancias y especificaciones (DWG editable + PDF).\n4.\tLista de materiales completa: ítem, cantidad, material, dimensiones y costo estimado.\n5.\tMemoria descriptiva: principio de funcionamiento, ventajas, limitaciones y mantenimiento.\n6.\tGuía de montaje paso a paso: para que un taller pueda fabricar e instalar el sistema sin dudas.\n\nProceso y participación del cliente (",
+  "query": "pdf extraction",
+  "found_at": "2026-12-26 22:58"
  }
 ]
