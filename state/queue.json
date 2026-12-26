@@ -7083,5 +7083,44 @@
   "desc": "We are seeking an Illinois-licensed architect to prepare signed and sealed architectural drawings for the removal of an existing secondary entrance into a condominium kitchen in Wilmette, Illinois, and the infill of the doorway. The main entrance will remain in place.\r\n\r\nThe Village of Wilmette requires signed and sealed architectural plans due to the life safety implications of removing an existing means of egress and maintaining the required fire rating of the corridor.\r\n\r\nScope of Services:\r\n- Review existing conditions and applicable building and fire codes to determine whether the secondary entrance can be removed.\r\n- Prepare existing and proposed floor plans showing the affected doorway and remaining means of egress.\r\n- Provide wall infill details to maintain the required corridor fire rating.\r\n- Provide signed and sealed PDF drawings suitable for Village permit review, including any necessary revisions in response to Village comments.\r\n\r\nExisting-condition floor plans are available in PDF and editable DXF formats and can be provided privately through Freelancer.\r\n\r\nPlease include your active Illinois architect license number, a fixed-fee proposal, estimated turnaround time, and any additional services or fees that may be required. The architect signing and sealing the drawings must be responsible for the work.",
   "query": "pdf extraction",
   "found_at": "2026-12-26 15:14"
+ },
+ {
+  "id": 40884486,
+  "title": "Susun Daftar 10 Poin",
+  "budget_min": 50000.0,
+  "budget_max": 100000.0,
+  "currency": "USD",
+  "usd_rate": 1.0,
+  "bids": 3,
+  "url": "https://www.freelancer.com/projects/report-writing/Susun-Daftar-Poin",
+  "desc": "Saya membutuhkan bantuan untuk mengolah data atau menyusun daftar 10 poin yang akan digunakan untuk laporan atau tugas.\n\nHasil akhir harus rapi, jelas, mudah dipahami, dan siap dimasukkan ke dalam laporan atau tugas. Saya akan memberikan arahan serta materi yang diperlukan setelah proyek dimulai.",
+  "query": "data extraction",
+  "found_at": "2026-12-26 19:28"
+ },
+ {
+  "id": 40884433,
+  "title": "Mobile and Computer Security Audit",
+  "budget_min": 12500.0,
+  "budget_max": 37500.0,
+  "currency": "INR",
+  "usd_rate": 0.010766,
+  "bids": 12,
+  "url": "https://www.freelancer.com/projects/security-auditing/Mobile-Computer-Security-Audit",
+  "desc": "I am seeking an experienced cybersecurity freelancer for a confidential audit of my mobile device, laptop, and primary accounts to identify vulnerabilities, doxing risks, or unauthorized access. The scope includes checking for spyware, suspicious network activity, OSINT data leaks, unauthorized social media access and mobile signaling risks (such as SS7 vulnerabilities or SIM-swap vectors), while documenting indicators of compromise to help trace potential intrusions. Deliverables include a remediation checklist and a brief summary of the diagnosis used so I can maintain my security moving forward. Please share your relevant experience (including telecom/mobile signaling security), preferred toolkit, timeline, and pricing.",
+  "query": "data extraction",
+  "found_at": "2026-12-26 19:28"
+ },
+ {
+  "id": 40884465,
+  "title": "AutoCAD Road Layout for Renovation",
+  "budget_min": 1500.0,
+  "budget_max": 12500.0,
+  "currency": "INR",
+  "usd_rate": 0.010766,
+  "bids": 20,
+  "url": "https://www.freelancer.com/projects/cad-drafting-review/AutoCAD-Road-Layout-for-Renovation",
+  "desc": "I need an accurate AutoCAD road layout drawing to support a renovation or extension project. The drawing should be clear, professionally presented, and suitable for use during the design and planning process.\n\nPlease provide the final editable AutoCAD file along with a PDF version of the completed layout.",
+  "query": "pdf extraction",
+  "found_at": "2026-12-26 19:28"
  }
 ]
