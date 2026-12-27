@@ -7161,5 +7161,31 @@
   "desc": "Descripción del proyecto:\nSe busca un profesional para diseñar un sistema de bloqueo mecánico para un portón corredizo de doble hoja de madera, de considerable peso.\nEl objetivo es crear un mecanismo que bloquee e inmovilice ambas hojas de manera efectiva, impidiendo su apertura forzada desde el exterior. La solución debe ser sencilla, robusta, confiable y adaptada a un portón pesado.\n\nCriterios de diseño (no negociables):\n•\t100% mecánico: no se aceptan soluciones electrónicas, eléctricas, motorizadas ni con microcontroladores.\n•\tSolución a medida y creativa: no se aceptan propuestas basadas en productos comerciales estándar (cerraduras de catálogo, candados, etc.).\n\nEntregables obligatorios (paquete completo de diseño):\n1.\tModelo 3D técnico del mecanismo: vistas explotadas, cortes y detalles de cada pieza, con materiales y dimensiones. No se acepta una sola vista: deben incluirse las suficientes para entender el funcionamiento completo.\n2.\tAnimación o secuencia de funcionamiento (valorada): video corto o GIF mostrando el ciclo de bloqueo/desbloqueo.\n3.\tPlanos de taller 2D: fabricación de cada pieza con cotas, tolerancias y especificaciones (DWG editable + PDF).\n4.\tLista de materiales completa: ítem, cantidad, material, dimensiones y costo estimado.\n5.\tMemoria descriptiva: principio de funcionamiento, ventajas, limitaciones y mantenimiento.\n6.\tGuía de montaje paso a paso: para que un taller pueda fabricar e instalar el sistema sin dudas.\n\nProceso y participación del cliente (",
   "query": "pdf extraction",
   "found_at": "2026-12-26 22:58"
+ },
+ {
+  "id": 40884901,
+  "title": "Desain Logo Bisnis Profesional",
+  "budget_min": 250.0,
+  "budget_max": 750.0,
+  "currency": "USD",
+  "usd_rate": 1.0,
+  "bids": 5,
+  "url": "https://www.freelancer.com/projects/branding/Desain-Logo-Bisnis-Profesional",
+  "desc": "Saya membutuhkan desain logo untuk bisnis atau produk yang akan digunakan terutama di website atau toko online.\n\nLogo perlu terlihat profesional, mudah dikenali, dan tetap jelas saat digunakan dalam berbagai ukuran digital. Saya terbuka untuk konsep kreatif yang sesuai dengan kebutuhan branding bisnis.\n\nHasil akhir diharapkan mencakup file logo berkualitas tinggi dalam format yang siap digunakan untuk web.",
+  "query": "web scraping",
+  "found_at": "2026-12-27 02:27"
+ },
+ {
+  "id": 40884829,
+  "title": "Commission-Only Cold Caller / Closer — $500 Per Closed Client",
+  "budget_min": 250.0,
+  "budget_max": 750.0,
+  "currency": "USD",
+  "usd_rate": 1.0,
+  "bids": 0,
+  "url": "https://www.freelancer.com/projects/cold-calling/Commission-Only-Cold-Caller-Closer",
+  "desc": "Commission-Only Cold Caller / Closer — $500 Per Closed Client\n\nI run Cornerstone Business Systems. We help busy local business owners (HVAC, plumbing, roofing, cleaning) stop losing jobs to missed calls — booking, instant text back, follow-ups, and Google review requests, set up for them personally.\n\nI'm looking for a full-cycle closer: you cold call owners, present the offer, handle objections, and close. Not booked calls. Not setter-only.\n\nPay: $500 per closed client, commission-only, no base. Paid after the client's payment clears. Script and a ranked lead list of 200 businesses provided.\n\nThe offer: $1,000 to start, then $500/month, month-to-month. For owners getting more business than they can handle — if a business is slow, it's not a fit and we don't sell to them.\n\nRemote, US business hours. Skills: cold calling, sales, closing.\n\nTo apply: confirm in writing you're good with commission-only AND cold calling, and send a short voice note or call sample.\n\n— Isaac Adams, Cornerstone Business Systems, bookedbycornerstone.com",
+  "query": "google sheets automation",
+  "found_at": "2026-12-27 02:27"
  }
 ]
