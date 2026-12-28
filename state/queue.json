@@ -7642,5 +7642,31 @@
   "desc": "Descrição:\n\nProcuro profissional de revisão de textos para realizar a revisão de provas de um livro técnico na área de engenharia, já diagramado e em fase final antes da publicação.\n\nDetalhes do material:\n- Volume: 124 páginas em formato A4, aproximadamente 31.600 palavras, em português do Brasil.\n- Estado atual: O texto já passou por etapas prévias de revisão estrutural e de estilo. Esta etapa consiste exclusivamente na revisão de provas (copidesque final de fechamento).\n\nEscopo de trabalho:\n- Correção de ortografia, gramática, concordância, regência, crase e pontuação, conforme o Acordo Ortográfico vigente e a norma culta.\n- Verificação minuciosa de erros de digitação, palavras repetidas, espaçamentos indevidos e padronização geral (uso de maiúsculas, numerais e siglas).\n- Todas as marcações e observações devem ser inseridas obrigatoriamente como comentários no próprio arquivo PDF, sem alterar a diagramação ou editar diretamente o texto.\n\nDiretrizes e restrições importantes:\n- Não reescrever frases nem alterar o estilo ou voz do autor.\n- Não modificar termos técnicos do setor que constam no glossário da obra (ex.: Demurrage, baseline, lead time, slitting, desgargalamento, entre outros).\n- Não propor alterações que ampliem a mancha de texto ou o número final de páginas.\n- Respeitar as diretrizes de estilo da obra: sem travessões e sem reticências (substituídos por vírgula ou dois-pontos), termos técnicos em inglês mantidos em redondo (sem itálico), e formato padronizado nas ",
   "query": "pdf extraction",
   "found_at": "2026-12-28 01:21"
+ },
+ {
+  "id": 40886361,
+  "title": "Commission-Based Web Design Sales Partners",
+  "budget_min": 250.0,
+  "budget_max": 750.0,
+  "currency": "USD",
+  "usd_rate": 1.0,
+  "bids": 9,
+  "url": "https://www.freelancer.com/projects/sales/Commission-Based-Web-Design-Sales-40886361",
+  "desc": "Sales partner for web design studio, commission only (25%)\n\nI run a web design studio that builds websites for businesses worldwide. I am looking for people who know business owners and can introduce the ones who need a new or better website.\n\nHow it works:\n\n1. You introduce an interested business owner.\n2. I make them a free homepage mockup before they pay anything.\n3. If they go ahead, I handle the call, price, website and payment.\n\nYou earn 25% of the first project, paid once the client has paid in full. For example, an AED 8,000 project pays you AED 2,000. There is no limit on how many clients you can introduce.\n\nThis is commission only. There is no salary or hourly pay, and the budget shown is only an example of one commission.\n\nPlease tell me:\n\n1. What do you do, and where are you based?\n2. What type of business would you introduce first?\n3. How do you usually introduce people?",
+  "query": "web scraping",
+  "found_at": "2026-12-28 08:47"
+ },
+ {
+  "id": 40886330,
+  "title": "iPhone Fashion Ad Video Shoot",
+  "budget_min": 1500.0,
+  "budget_max": 12500.0,
+  "currency": "INR",
+  "usd_rate": 0.010702,
+  "bids": 0,
+  "url": "https://www.freelancer.com/projects/photography/iPhone-Fashion-Video-Shoot",
+  "desc": "I need a videographer for a full-day iPhone shoot at our office in the City Lights area of Surat, Gujarat, India. The goal is to capture premium raw video clips for social media ads featuring men’s clothing, women’s clothing, and accessories such as bags, shoes, or jewellery.\n\nWe will provide all models. First, we will maybe shoot without models only.\nPlease shoot a variety of footage, including models wearing and moving in the products, close-up product shots on a plain background, and products shown in a lifestyle office or indoor setting.\n\nNo editing is required. I need all original raw clips uploaded to Google Drive after the shoot. The full-day payment is ₹5,000. If the footage quality meets our expectations, this can become a long-term collaboration.",
+  "query": "google sheets automation",
+  "found_at": "2026-12-28 08:47"
  }
 ]
