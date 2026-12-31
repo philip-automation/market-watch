@@ -8539,5 +8539,83 @@
   "desc": "Potrzebuję bota do konkretnej gry przeglądarkowej, który będzie automatyzował codzienne czynności. Gra udostępnia zarówno oficjalne API, jak i panel w przeglądarce po zalogowaniu.\n\nZależy mi na prostym, stabilnym rozwiązaniu wykorzystującym API tam, gdzie jest to możliwe, oraz automatyzacji działań w panelu przeglądarkowym w razie potrzeby. Oczekuję działającego narzędzia wraz z krótką instrukcją konfiguracji i uruchomienia oraz informacji jak dodac rzeczy pod przyszle aktualizacje.",
   "query": "telegram bot",
   "found_at": "2026-12-31 00:10"
+ },
+ {
+  "id": 40890680,
+  "title": "Closer Freelance para Vender Webs",
+  "budget_min": 30.0,
+  "budget_max": 250.0,
+  "currency": "EUR",
+  "usd_rate": 1.05888,
+  "bids": 10,
+  "url": "https://www.freelancer.com/projects/sales/Closer-Freelance-para-Vender-Webs",
+  "desc": "# Closer de ventas freelance | 150 € por venta | En remoto\n\nVende un producto claro, con precio cerrado y fácil de explicar: una web profesional por 500 € + IVA. Nosotros te pasamos los leads cualificados y tú te centras en cerrar.\n\nEn **Homerlin** hemos creado la **web exprés**, un servicio para empresas, autónomos y negocios que necesitan una web sencilla y profesional. Buscamos closers freelance para venderla.\n\n## Qué venderás\n\nUna web o landing page por **500 € + IVA, en un pago único**, que incluye:\n\n- 8 propuestas de diseño para elegir.\n- Hasta 6 rondas de cambios sobre la propuesta elegida.\n- Formularios o reservas que llegan por email o WhatsApp.\n- Hosting y dominio gratis el primer año, si el cliente no los tiene.\n\nAdemás, cada negocio puede pedir una **muestra gratuita de su portada antes de contratar**, un buen argumento para cerrar.\n\nConoce el servicio: https://homerlin.com/paginas-web-express\n\n## Qué ofrecemos\n\n- **30% de comisión: 150 € por cada web vendida.** Con 10 ventas al mes, 1.500 €. Con 20, 3.000 €.\n- **Leads cualificados**, para que dediques tu tiempo a cerrar.\n- **Acceso a nuestro CRM**, con tus oportunidades organizadas.\n- **Nosotros hacemos la web** y nos ocupamos del cliente después de la venta.\n- **Trabajo en remoto**, organizando tú tus horarios.\n\n## Qué harás\n\n- Contactar con los leads y entender qué necesita cada negocio.\n- Presentar la web exprés, resolver objeciones y cerrar la venta.\n- Hacer seguimiento hasta obtener una respuesta clara.\n- Ac",
+  "query": "web scraping",
+  "found_at": "2026-12-31 06:51"
+ },
+ {
+  "id": 40890917,
+  "title": "Data Entry and Email Collection",
+  "budget_min": 12500.0,
+  "budget_max": 37500.0,
+  "currency": "INR",
+  "usd_rate": 0.010663,
+  "bids": 14,
+  "url": "https://www.freelancer.com/projects/data-management/Data-Entry-Email-Collection",
+  "desc": "I need help with data entry and collecting email addresses, with the completed information delivered in a clean, well-organized CSV file. Please ensure the data is accurate, consistently formatted, and ready to use.",
+  "query": "data extraction",
+  "found_at": "2026-12-31 06:51"
+ },
+ {
+  "id": 40890819,
+  "title": "Spreadsheet Data Entry and CCTV Review -- 2",
+  "budget_min": 12500.0,
+  "budget_max": 37500.0,
+  "currency": "INR",
+  "usd_rate": 0.010663,
+  "bids": 19,
+  "url": "https://www.freelancer.com/projects/report-writing/Spreadsheet-Data-Entry-CCTV-Review",
+  "desc": "I need help with both spreadsheet work and CCTV footage review.\n\nFor the spreadsheet portion, I need data entered from paper files, photos, or PDFs, an existing spreadsheet cleaned up and organized, and a new spreadsheet template created for tracking information.\n\nI also need CCTV footage reviewed and a clear report prepared based on the findings. The final deliverables should include the completed and organized spreadsheet files, the new tracking template, and the CCTV review report.",
+  "query": "data extraction",
+  "found_at": "2026-12-31 06:51"
+ },
+ {
+  "id": 40890605,
+  "title": "Wikipedia Page Creation for Notable Individual",
+  "budget_min": 250.0,
+  "budget_max": 750.0,
+  "currency": "USD",
+  "usd_rate": 1.0,
+  "bids": 19,
+  "url": "https://www.freelancer.com/projects/article-rewriting/Wikipedia-Page-Creation-for-Notable-40890605",
+  "desc": "I need a skilled Wikipedia editor to create a page about a notable person. The subject has significant public recognition, awards, and influence.\n\nRequirements:\n- Utilize articles from well-known news websites or newspapers as sources.\n- Ensure the page meets Wikipedia's notability and sourcing guidelines.\n- Experience with Wikipedia's formatting and editorial standards is essential.\n\nIdeal Skills:\n- Expertise in Wikipedia content creation\n- Strong research and writing skills\n- Familiarity with notability criteria and reliable sourcing\n\nPlease provide examples of previous Wikipedia pages created.\n\nThis is about George Ford - the creator of the popular title on Netflix called \"Fireplace for Your Home\". It's turned into a world wide hit with hundreds of millions of views and popularized the background scenery that we all see on televisions everywhere now. We've gathered many direct links to articles, foot notes and have had chat-gpt out together / assemble the article for submission.  So much of the heavy lifting has been completed.",
+  "query": "gpt integration",
+  "found_at": "2026-12-31 06:51"
+ },
+ {
+  "id": 40890878,
+  "title": "TwinCAT PLC Programming for Test Bench Automation",
+  "budget_min": 150000.0,
+  "budget_max": 250000.0,
+  "currency": "INR",
+  "usd_rate": 0.010663,
+  "bids": 9,
+  "url": "https://www.freelancer.com/projects/automation/TwinCAT-PLC-Programming-for-Test",
+  "desc": "I'm looking for an experienced TwinCAT PLC programmer to create a new PLC program for a test bench or laboratory setup. The program should control and read from various components including sensors, motors, valves, actuators, safety devices, alarms, and emergency stops. \n\nKey requirements:\n- Develop a robust and efficient PLC program from scratch.\n- Integrate sensors and measurement devices, motors, valves, and safety systems.\n- Ensure safety protocols for alarms and emergency stops are in place.\n- Experience with TwinCAT and PLC programming is essential.\n- Background in automation and control systems is a plus.\n\nPlease provide examples of previous work and relevant qualifications.",
+  "query": "python automation",
+  "found_at": "2026-12-31 06:51"
+ },
+ {
+  "id": 40890650,
+  "title": "Recover Gmail With Email Address",
+  "budget_min": 30.0,
+  "budget_max": 250.0,
+  "currency": "USD",
+  "usd_rate": 1.0,
+  "bids": 6,
+  "url": "https://www.freelancer.com/projects/data-recovery/Recover-Gmail-With-Email-Address",
+  "desc": "I need help recovering access to a Gmail account. The recovery phone number or email is no longer available, and I cannot access any existing recovery option, previously used device, browser, or previous password.\n\nI only have the Gmail address. Please provide a legitimate, Google-compliant recovery approach and clear guidance on any steps that may still be possible.",
+  "query": "google sheets automation",
+  "found_at": "2026-12-31 06:51"
  }
 ]
