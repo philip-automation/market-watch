@@ -8851,5 +8851,57 @@
   "desc": "Preciso digitar o conteúdo de imagens ou arquivos PDF e receber o material em texto simples. O texto deve ser transcrito com atenção, preservando corretamente as informações do arquivo original.",
   "query": "pdf extraction",
   "found_at": "2027-01-01 09:55"
+ },
+ {
+  "id": 40892326,
+  "title": "Remote Cold Callers for US Businesses",
+  "budget_min": 100.0,
+  "budget_max": 300.0,
+  "currency": "USD",
+  "usd_rate": 1.0,
+  "bids": 8,
+  "url": "https://www.freelancer.com/projects/cold-calling/Remote-Cold-Callers-for-Businesses",
+  "desc": "Nexora Web is Looking for Cold Callers!\n\nNexora Web is hiring remote cold callers to contact small businesses across the USA and introduce our services.\n\nPayment:\n* 20–30% commission per successful sale.\n* Approximately $100–$200 per sale.\n* Payment after the client completes payment.\n\nWe Provide:\n* Potential client leads and phone numbers.\n* Ready-scripts\n\nRequirements:\n* Good spoken English.\n* Clear communication skills.\n\nWork: Remote | Commission-based\n\nInterested? Send a DM with your country and experience.",
+  "query": "web scraping",
+  "found_at": "2027-01-01 18:06"
+ },
+ {
+  "id": 40892503,
+  "title": "Integrate Terrestrial and Satellite Networks",
+  "budget_min": 12500.0,
+  "budget_max": 37500.0,
+  "currency": "INR",
+  "usd_rate": 0.010683,
+  "bids": 3,
+  "url": "https://www.freelancer.com/projects/network-engineer/Integrate-Terrestrial-Satellite-Networks",
+  "desc": "I need to connect terrestrial network data with a non-terrestrial network, such as an Orbit network, for CanadaTronix Automation in Toronto, Ontario, Canada.\n\nThe main objective is to enable sensor and automation data transmission from remote locations where conventional ground connectivity may be limited or unavailable. I need support designing and implementing a reliable integration between the terrestrial and satellite communication layers, including the data flow, connectivity approach, and practical testing.\n\nThe final deliverable should be a working, documented solution that demonstrates successful transmission of sensor and automation data between the remote side and the terrestrial network through the non-terrestrial connection.",
+  "query": "data extraction",
+  "found_at": "2027-01-01 18:06"
+ },
+ {
+  "id": 40892541,
+  "title": "Plan financiero para importaciones",
+  "budget_min": 250.0,
+  "budget_max": 750.0,
+  "currency": "USD",
+  "usd_rate": 1.0,
+  "bids": 10,
+  "url": "https://www.freelancer.com/projects/financial-analysis/Plan-financiero-para-importaciones",
+  "desc": "Necesito desarrollar un presupuesto y plan financiero para un proyecto de importaciones durante el primer año de operación.\n\nYa cuento con precios de compra, costos de envío, costos de aduana e impuestos. Quiero que esta información se organice en un modelo financiero claro que me permita estimar la inversión inicial, el costo total de importación, los márgenes y la viabilidad económica del proyecto.\n\nEl entregable debe incluir un presupuesto estructurado y proyecciones financieras para el primer año, preferiblemente en Excel o Google Sheets, con fórmulas editables y supuestos claramente identificados.",
+  "query": "google sheets automation",
+  "found_at": "2027-01-01 18:06"
+ },
+ {
+  "id": 40892444,
+  "title": "Animate a Hilarious Moon Honeymoon",
+  "budget_min": 1500.0,
+  "budget_max": 12500.0,
+  "currency": "INR",
+  "usd_rate": 0.010683,
+  "bids": 18,
+  "url": "https://www.freelancer.com/projects/voice-acting/Animate-Hilarious-Moon-Honeymoon",
+  "desc": "I have 7 high-resolution 9:16 Pixar-style scene images with consistent characters, along with a scene-by-scene Hinglish dialogue script, motion prompts, and an SFX/BGM cue sheet. I need these assets turned into a polished, fast-paced 50-second vertical YouTube Short titled “Honny-Moon on the Moon.”\n\nPlease animate each image into a 5 to 7 second clip with smooth low-gravity movement, expressive character animation, and accurate lip-sync. Use my motion prompts as a guide while adding creative comedy moments that improve timing, reactions, and visual humor.\n\nThe final video should include Bollywood-style dramatic comedy voiceovers in Hinglish for both male and female characters, synchronized comedic effects such as boing, whoosh, and pop sounds, plus the supplied background music cues. Add clean white Hinglish captions with highlighted key words for readability and engagement.\n\nDeliver a seamless-loop 9:16 short that feels energetic, funny, and ready to publish on YouTube Shorts. Please share 1 to 2 relevant comedy Reels or Shorts you have edited, along with your per-video rate and turnaround time.",
+  "query": "python script",
+  "found_at": "2027-01-01 18:06"
  }
 ]
